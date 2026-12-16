@@ -1,0 +1,59 @@
+name: Request Claude Ultra
+description: Request a code for six months of Claude Ultra, for Crossplane maintainers
+title: "Claude Ultra request"
+labels: ["cncf-benefits"]
+assignees: ["jbw976"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Read the CNCF FAQ before you fill this in
+
+        **[Claude Ultra for CNCF Maintainers FAQ](https://contribute.cncf.io/resources/services/claude-ultra-faq/)**
+
+        If you already have a Claude plan, what you do before and after redeeming your code decides whether you get the full six months and whether you are billed afterwards. A code works only once and can't be replaced.
+
+        Open this issue from your own GitHub account, because the code is requested for the account that opens it. This issue is public. If there is anything you would rather not share here, send @jbw976 a direct message on [Crossplane Slack](https://slack.crossplane.io).
+  - type: checkboxes
+    id: faq
+    attributes:
+      label: CNCF FAQ
+      options:
+        - label: I have read the [Claude Ultra FAQ](https://contribute.cncf.io/resources/services/claude-ultra-faq/), and I know what I need to do before I redeem a code and during the six months.
+          required: true
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Which personal Claude plan are you on today?
+      description: CNCF asks for this so they can send the right instructions with your code.
+      options:
+        - None/Free
+        - Pro
+        - Max
+        - Ultra
+        - I'll send this in a direct message
+    validations:
+      required: true
+  - type: dropdown
+    id: payment
+    attributes:
+      label: How do you pay for it?
+      options:
+        - I don't pay for a personal plan
+        - On the web
+        - App Store
+        - Google Play
+        - I'll send this in a direct message
+    validations:
+      required: true
+  - type: checkboxes
+    id: eligibility
+    attributes:
+      label: Eligibility
+      options:
+        - label: My GitHub handle is listed in [maintainers.yaml](https://github.com/crossplane/.project/blob/main/maintainers.yaml). If it isn't, open a pull request to add it first.
+          required: true
+        - label: I am 18 or older (the minimum age is higher in some countries), and I am in a [region where Claude is available](https://www.anthropic.com/supported-countries).
+          required: true
+        - label: I accept Claude's [Consumer Terms](https://www.anthropic.com/legal/consumer-terms) and [Usage Policy](https://www.anthropic.com/legal/aup).
+          required: true
