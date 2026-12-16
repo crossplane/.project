@@ -1,0 +1,19 @@
+name: Request GitHub Copilot Enterprise
+description: Request a GitHub Copilot Enterprise seat, for Crossplane maintainers
+title: "Copilot request"
+labels: ["cncf-benefits"]
+assignees: ["jbw976"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read [CNCF's Copilot announcement](https://contribute.cncf.io/blog/2025/12/16/github-copilot-enterprise-for-maintainers/) for what's included.
+
+        Open this issue from your own GitHub account, because the seat is requested for the account that opens it.
+  - type: checkboxes
+    id: eligibility
+    attributes:
+      label: Eligibility
+      options:
+        - label: My GitHub handle is listed in [maintainers.yaml](https://github.com/crossplane/.project/blob/main/maintainers.yaml). If it isn't, open a pull request to add it first.
+          required: true
