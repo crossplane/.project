@@ -117,6 +117,7 @@ maintainers:
           - dzmoore
           - ferim4
           - ZahraAssdizadeh
+          - gravufo
       - name: "servicedesk" # This team grants access to the CNCF Jira Service Desk seats, which are limited. Currently, this is core maintainers and steering committee.
         members:
           - bassam
