@@ -42,7 +42,7 @@ If you're on the `servicedesk` team in `maintainers.yaml`, here's how we handle 
 
 1. Make sure every request has an issue. If someone reaches out to you directly, just ask them to open one so we don't lose track of it.
 2. Check that they're listed in `maintainers.yaml`, because the CNCF will check that too.
-3. Roughly once a week, open a single Service Desk ticket with all the new requests, following the CNCF's instructions for [Copilot](https://contribute.cncf.io/blog/2025/12/16/github-copilot-enterprise-for-maintainers/#how-to-apply) and [Claude Ultra](https://contribute.cncf.io/blog/2026/11/11/free-claude-ultra-for-cncf-maintainers/#how-to-request-a-code).
+3. Roughly once a week, file the new requests with the CNCF Service Desk. All of the Copilot requests can go in a single ticket, following the CNCF's [Copilot instructions](https://contribute.cncf.io/blog/2025/12/16/github-copilot-enterprise-for-maintainers/#how-to-apply). Claude Ultra needs a separate ticket for each person, with their GitHub handle and current Claude plan, following the CNCF's [Claude Ultra instructions](https://contribute.cncf.io/blog/2026/11/11/free-claude-ultra-for-cncf-maintainers/#how-to-request-a-code).
 4. Leave a comment on each issue to let them know their request has been sent to the CNCF.
 5. If the CNCF sends the Claude codes back to us, DM everything they sent to the requestor.
 6. Once they've confirmed they have access, we can close the issue.
